@@ -2,6 +2,9 @@
 
 Sistema preditivo de evasão escolar desenvolvido com Machine Learning, utilizando dados públicos do INEP e IBGE.
 
+DEMO
+![](https://preview.redd.it/why-is-the-web-browser-stuck-on-a-white-screen-and-how-do-i-v0-589tim35iu0f1.jpeg?auto=webp&s=cd2dca10bc539adf7780ae168cc6008299437000)
+
 ## 📋 Sobre o Projeto
 
 Este projeto visa desenvolver um sistema capaz de identificar escolas com alto risco de evasão escolar no Ensino Médio, utilizando técnicas de Machine Learning e dados públicos brasileiros.
