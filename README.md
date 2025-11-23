@@ -2,8 +2,7 @@
 
 Sistema preditivo de evasão escolar desenvolvido com Machine Learning, utilizando dados públicos do INEP e IBGE.
 
-DEMO
-![](https://preview.redd.it/why-is-the-web-browser-stuck-on-a-white-screen-and-how-do-i-v0-589tim35iu0f1.jpeg?auto=webp&s=cd2dca10bc539adf7780ae168cc6008299437000)
+![Screenshot de demonstração do dashboard](./screenshots/screenshot-1.png)
 
 ## 📋 Sobre o Projeto
 
@@ -48,6 +47,8 @@ Este projeto visa desenvolver um sistema capaz de identificar escolas com alto r
 - **Features utilizadas**: 40 features numéricas
 - **Variável alvo**: Taxa de evasão escolar em 2023 (binarizada: Alta ≥20%, Baixa <20%)
 
+![Screenshot demonstração mapa por risco de evasão](./screenshots/screenshot-2.png)
+
 ## 📈 Resultados do Modelo
 
 ### Métricas de Desempenho
@@ -74,6 +75,8 @@ Este projeto visa desenvolver um sistema capaz de identificar escolas com alto r
 3. Taxa de Aprovação 2019 (Série 1) - 11.50%
 4. Taxa de Evasão 2019 - 9.14%
 5. Microrregião ID - 7.62%
+
+![Screenshot demonstração ranking de fatores mais influentes na predição de evasão](./screenshots/screenshot-3.png)
 
 ## 🛠️ Instalação e Configuração
 
